@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+package-lock.json
+yarn.lock
+coverage/
+.nyc_output/
+*.tsbuildinfo
+package.json
